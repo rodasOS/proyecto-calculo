@@ -1,0 +1,10 @@
+streamlit
+google-genai
+chromadb
+langchain
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+pypdf
+python-dotenv
+rank-bm25
