@@ -142,7 +142,7 @@ def mostrar_respuesta(user_input, audio_data):
 
         response = consultar_gemini(text_content)
 
-        st.session_state.chat_history.append({"role": "model", "content": response.text})
+        st.session_state.chat_history.append({"role": "model", "content": response})
         return True
 
     except Exception as e:
